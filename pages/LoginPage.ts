@@ -15,7 +15,7 @@ export class LoginPage {
     }
 
     async goto() {
-        await this.page.goto('https://www.saucedemo.com/v1/index.html');
+        await this.page.goto('https://www.saucedemo.com/');
 
     }
 
